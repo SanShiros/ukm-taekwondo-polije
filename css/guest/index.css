@@ -17,7 +17,6 @@ h3,
   font-family: "Roboto", sans-serif;
 }
 
-/* Tombol (dipakai di hero dan section profile) */
 .btn-primary {
   background: #8f1618;
   color: #fff;
@@ -112,7 +111,6 @@ h3,
   cursor: pointer;
   transition: all 0.2s ease;
 }
-
 .hero-buttons button a {
   color: #fff;
   text-decoration: none;
@@ -138,7 +136,6 @@ h3,
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: flex-start;
   padding: 30px 24px;
   background-color: #8f1618;
   color: #fff;
@@ -153,7 +150,7 @@ h3,
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* kilau yang lewat saat di-hover */
+/* kilau saat hover */
 .feature-card::after {
   content: "";
   position: absolute;
@@ -179,12 +176,6 @@ h3,
 .feature-card:hover .feature-icon {
   transform: scale(1.15) rotate(-6deg);
 }
-.feature-icon img {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-  filter: brightness(0) invert(1);
-}
 
 .feature-card h3 {
   margin-bottom: 10px;
@@ -194,13 +185,343 @@ h3,
 }
 .feature-card p {
   font-size: 0.9rem;
-  font-weight: 400;
   line-height: 1.5;
   color: #e2e2e2;
 }
 
 /* =========================================================
-   4. PROFILE
+   4. JADWAL LATIHAN
+   ========================================================= */
+.schedule-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.schedule-container {
+  width: 100%;
+  max-width: 1160px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.11);
+}
+
+.schedule-info {
+  flex: 1;
+  max-width: 350px;
+}
+
+.schedule-badge {
+  display: block;
+  margin-bottom: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #8f1618;
+}
+
+.schedule-title {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  line-height: 1.3;
+  color: #333;
+}
+
+.schedule-desc {
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.schedule-table-wrapper {
+  flex: 1.5;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+.schedule-table thead {
+  background: #8f1618;
+  color: #fff;
+}
+.schedule-table th {
+  padding: 15px 20px;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+}
+.schedule-table td {
+  padding: 18px 20px;
+  color: #333;
+  border-bottom: 1px solid #eaeaea;
+}
+.schedule-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.schedule-table tbody td:first-child {
+  font-weight: 600;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #8f1618;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+.btn-whatsapp:hover {
+  background: #a00000;
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   5. LOKASI
+   ========================================================= */
+.location-card {
+  max-width: 1160px;
+  margin: 24px auto 0;
+  padding: 28px 32px 32px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.location-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.location-badge {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #8b1a1a;
+}
+
+.location-name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+.location-button {
+  flex: 0 0 auto;
+  padding: 11px 24px;
+  background: #fff;
+  border: 2px solid #8b1a1a;
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #8b1a1a;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+.location-button:hover {
+  background: #8b1a1a;
+  color: #fff;
+}
+
+.location-map {
+  border-radius: 16px;
+  overflow: hidden;
+}
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: 340px;
+  border: 0;
+}
+
+/* =========================================================
+   6. CARA BERGABUNG
+   ========================================================= */
+.join-section {
+  max-width: 1160px;
+  margin: 40px auto 0;
+  padding: 40px 40px 44px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  scroll-margin-top: 110px;
+  box-sizing: border-box;
+}
+
+.join-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.join-badge {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #8b1a1a;
+}
+
+.join-title {
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+.join-desc {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #5c5c5c;
+}
+
+.join-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.join-steps::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  left: 16.66%;
+  right: 16.66%;
+  border-top: 2px dashed #d9a8a8;
+  z-index: 0;
+}
+
+.join-step {
+  position: relative;
+  z-index: 1;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.join-step-number {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #8b1a1a;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  box-shadow: 0 0 0 6px #fff;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+.join-step:hover .join-step-number {
+  transform: translateY(-4px);
+  background: #6f1313;
+}
+
+.join-step-icon {
+  margin-bottom: 8px;
+  color: #8b1a1a;
+}
+
+.join-step h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+.join-step p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #5c5c5c;
+}
+
+.join-step-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #8b1a1a;
+  text-decoration: underline;
+}
+.join-step-link:hover {
+  color: #6f1313;
+}
+
+.join-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.join-button {
+  padding: 13px 30px;
+  border: 2px solid #8b1a1a;
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+.join-button-solid {
+  background: #8b1a1a;
+  color: #fff;
+}
+.join-button-solid:hover {
+  background: #6f1313;
+  border-color: #6f1313;
+}
+.join-button-outline {
+  background: #fff;
+  color: #8b1a1a;
+}
+.join-button-outline:hover {
+  background: #8b1a1a;
+  color: #fff;
+}
+
+/* =========================================================
+   7. PROFILE
    ========================================================= */
 .profile-section {
   max-width: 1200px;
@@ -216,397 +537,13 @@ h3,
   color: #8f1618;
 }
 
-/* =========================================
-   Section Jadwal Latihan
-   ========================================= */
-
-.schedule-section {
-  /* Background abu-abu sangat muda seperti di gambar */
-  padding: 60px 20px;
-  display: flex;
-  justify-content: center;
-}
-
-.schedule-container {
-  background-color: #ffffff; /* Card putih */
-  width: 100%;
-  max-width: 1160px;
-  border-radius: 20px;
-  padding: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.11); /* Bayangan halus */
-}
-
-/* --- Kolom Kiri (Info) --- */
-.schedule-info {
-  flex: 1;
-  max-width: 350px;
-}
-
-.schedule-badge {
-  display: block;
-  font-family: "Roboto", sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #8f1618;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  margin-bottom: 10px;
-}
-
-.schedule-title {
-  font-size: 1.8rem;
-  color: #333;
-  margin-bottom: 15px;
-  line-height: 1.3;
-}
-
-.schedule-desc {
-  font-size: 0.9rem;
-  color: #555;
-  line-height: 1.6;
-  margin-bottom: 25px;
-}
-
-/* --- Kolom Kanan (Tabel) --- */
-.schedule-table-wrapper {
-  flex: 1.5; /* Tabel dibuat lebih lebar dari teks */
-  width: 100%;
-  background-color: #ffffff;
-  border-radius: 8px;
-  /* Border luar tipis */
-  border: 1px solid #eaeaea;
-  overflow: hidden; /* Agar sudut tabel melengkung rapi */
-}
-
-.schedule-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-  text-align: left;
-}
-
-.schedule-table thead {
-  background-color: #8f1618; /* Warna Merah Marun */
-  color: #ffffff;
-}
-
-.schedule-table th {
-  font-family: "Roboto", sans-serif;
-  font-weight: 700;
-  padding: 15px 20px;
-  border: none;
-}
-
-.schedule-table td {
-  padding: 18px 20px;
-  color: #333;
-  border-bottom: 1px solid #eaeaea;
-}
-
-/* Menghilangkan border bawah pada baris terakhir */
-.schedule-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-/* Font weight untuk kolom kegiatan (Latihan Rutin) */
-.schedule-table tbody td:first-child {
-  font-weight: 600;
-}
-
-.btn-whatsapp {
-  display: inline-block;
-  background-color: #8f1618; /* Warna Merah Marun */
-  color: #ffffff;
-  text-decoration: none;
-  padding: 12px 25px;
-  border-radius: 25px;
-  font-family: "Roboto", sans-serif; /* Pakai Roboto sesuai request awal */
-  font-weight: 700;
-  font-size: 0.85rem;
-  transition:
-    background-color 0.3s ease,
-    transform 0.2s ease;
-}
-
-.btn-whatsapp:hover {
-  background-color: #a00000;
-  transform: translateY(-2px);
-}
-
-/* --- Responsif untuk Mobile --- */
-@media (max-width: 768px) {
-  .schedule-container {
-    flex-direction: column;
-    padding: 30px 20px;
-    gap: 30px;
-  }
-
-  .schedule-info {
-    max-width: 100%;
-    text-align: left; /* Pastikan teks & tombol rata kiri di HP */
-  }
-
-  .schedule-table-wrapper {
-    width: 100%;
-    /* Izinkan scroll horizontal jika tabel kepanjangan di HP */
-    overflow-x: auto;
-  }
-
-  .schedule-table {
-    min-width: 500px; /* Memaksa tabel tetap lebar agar tidak berantakan */
-  }
-
-  /* Tombol dibuat menempel kiri */
-  .schedule-info .btn-primary {
-    display: inline-block;
-    margin-right: auto;
-  }
-}
-
-.join-section {
-  max-width: 1160px;
-  margin: 40px auto 0;
-  padding: 40px 40px 44px;
-  background: #ffffff;
-  border-radius: 24px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-  font-family: "Open Sans", sans-serif;
-  scroll-margin-top: 110px;
-  box-sizing: border-box;
-}
-
-.join-header {
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-.join-badge {
-  display: block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: #8b1a1a;
-  margin-bottom: 8px;
-}
-
-.join-title {
-  font-family: "Roboto", sans-serif;
-  font-size: 32px;
-  font-weight: 700;
-  color: #2a2a2a;
-  margin: 0 0 10px;
-}
-
-.join-desc {
-  font-size: 15px;
-  line-height: 1.6;
-  color: #5c5c5c;
-  margin: 0;
-}
-
-.join-steps {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.join-steps::before {
-  content: "";
-  position: absolute;
-  top: 28px;
-  left: 16.66%;
-  right: 16.66%;
-  border-top: 2px dashed #d9a8a8;
-  z-index: 0;
-}
-
-.join-step {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  padding: 0 10px;
-}
-
-.join-step-number {
-  width: 56px;
-  height: 56px;
-  margin: 0 auto 18px;
-  border-radius: 50%;
-  background: #8b1a1a;
-  color: #ffffff;
-  font-family: "Roboto", sans-serif;
-  font-size: 22px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 0 6px #ffffff;
-  transition:
-    transform 0.25s ease,
-    background 0.25s ease;
-}
-
-.join-step:hover .join-step-number {
-  transform: translateY(-4px);
-  background: #6f1313;
-}
-
-.join-step-icon {
-  color: #8b1a1a;
-  margin-bottom: 8px;
-}
-
-.join-step h3 {
-  font-family: "Roboto", sans-serif;
-  font-size: 19px;
-  font-weight: 700;
-  color: #2a2a2a;
-  margin: 0 0 8px;
-}
-
-.join-step p {
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: #5c5c5c;
-  margin: 0;
-}
-
-.join-step-link {
-  display: inline-block;
-  margin-top: 10px;
-  font-size: 13.5px;
-  font-weight: 600;
-  color: #8b1a1a;
-  text-decoration: underline;
-}
-
-.join-step-link:hover {
-  color: #6f1313;
-}
-
-.join-actions {
-  display: flex;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 40px;
-}
-
-.join-button {
-  font-family: "Roboto", sans-serif;
-  font-size: 15px;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 13px 30px;
-  border-radius: 999px;
-  border: 2px solid #8b1a1a;
-  transition:
-    background 0.25s ease,
-    color 0.25s ease;
-}
-
-.join-button-solid {
-  background: #8b1a1a;
-  color: #ffffff;
-}
-
-.join-button-solid:hover {
-  background: #6f1313;
-  border-color: #6f1313;
-}
-
-.join-button-outline {
-  background: #ffffff;
-  color: #8b1a1a;
-}
-
-.join-button-outline:hover {
-  background: #8b1a1a;
-  color: #ffffff;
-}
-
-@media (max-width: 768px) {
-  .join-section {
-    margin: 24px 16px 0;
-    padding: 28px 20px 32px;
-    border-radius: 20px;
-  }
-
-  .join-header {
-    text-align: left;
-    margin-bottom: 28px;
-  }
-
-  .join-title {
-    font-size: 26px;
-  }
-
-  .join-steps {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-
-  .join-steps::before {
-    display: none;
-  }
-
-  .join-step {
-    display: flex;
-    gap: 16px;
-    text-align: left;
-    padding: 0 0 26px;
-  }
-
-  .join-step:not(:last-child)::before {
-    content: "";
-    position: absolute;
-    top: 46px;
-    bottom: 4px;
-    left: 20px;
-    border-left: 2px dashed #d9a8a8;
-  }
-
-  .join-step-number {
-    flex: 0 0 42px;
-    width: 42px;
-    height: 42px;
-    margin: 0;
-    font-size: 18px;
-    box-shadow: 0 0 0 4px #ffffff;
-  }
-
-  .join-step-icon {
-    display: none;
-  }
-
-  .join-step h3 {
-    font-size: 17px;
-    margin-top: 8px;
-  }
-
-  .join-actions {
-    flex-direction: column;
-    margin-top: 12px;
-  }
-
-  .join-button {
-    text-align: center;
-  }
-}
-
-/* --- Sejarah singkat: logo kiri, teks kanan --- */
+/* --- Sejarah singkat --- */
 .profile-section .history {
   display: flex;
   align-items: center;
   gap: 56px;
   margin-top: 32px;
 }
-
 .profile-section .org-logo {
   flex: 0 0 38%;
 }
@@ -616,39 +553,15 @@ h3,
   height: auto;
   object-fit: contain;
 }
-
 .profile-section .history-text {
   flex: 1;
 }
-
-.profile-section .pill {
-  display: inline-block;
-  margin-bottom: 12px;
-  padding: 4px 14px;
-  border-radius: 999px;
-  background: #f6e3e3;
-  color: #8f1618;
-  font-size: 13px;
-  font-weight: 600;
-}
-
 .profile-section .history-text h3 {
   margin: 0 0 14px;
   font-size: 32px;
-  font-weight: 400;
-  color: #1a1a1a;
+  font-weight: bolder;
+  color: #8f1618;
 }
-
-.profile-section .mark {
-  display: inline-block;
-  padding: 2px 16px;
-  border-radius: 6px 14px 8px 12px;
-  background: #8f1618;
-  color: #fff;
-  font-weight: 700;
-  transform: rotate(-1.5deg);
-}
-
 .profile-section .history-text p {
   margin: 0;
   font-size: 16px;
@@ -656,12 +569,6 @@ h3,
   color: #555;
   text-align: justify;
 }
-
-.profile-section .history-text h3 {
-  color: #8f1618;
-  font-weight: bolder;
-}
-
 .profile-section .history-actions {
   display: flex;
   flex-wrap: wrap;
@@ -686,20 +593,18 @@ h3,
   text-align: center;
   font-size: 28px;
 }
-
 .profile-section .member-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 16px;
   margin-top: 16px;
 }
-
 .profile-section .member-card {
   position: relative;
   aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: 4px;
-  background-color: #8f1618;
+  background: #8f1618;
 }
 .profile-section .member-card img {
   display: block;
@@ -708,7 +613,6 @@ h3,
   object-fit: cover;
   object-position: top center;
 }
-
 .profile-section .member-info {
   position: absolute;
   left: 0;
@@ -726,22 +630,20 @@ h3,
 }
 .profile-section .member-info p {
   font-size: 9px;
-  font-weight: 400;
   line-height: 1.3;
 }
 
 /* =========================================================
-   5. PRESTASI DAN GALERI
+   8. PRESTASI DAN GALERI
    ========================================================= */
 .achievements-section {
   width: 100%;
-  background-color: #fff;
+  background: #fff;
 }
 
-/* --- Header merah + angka --- */
 .achievements-section .achievements-header {
   padding: 38px 44px 100px;
-  background-color: #8f1618;
+  background: #8f1618;
   color: #fff;
   text-align: center;
 }
@@ -754,7 +656,6 @@ h3,
   max-width: 560px;
   margin: 6px auto 0;
   font-size: 14px;
-  font-weight: 400;
   line-height: 1.5;
 }
 
@@ -774,7 +675,6 @@ h3,
   white-space: nowrap;
 }
 
-/* --- Filter + kartu prestasi --- */
 .achievements-section .prestasi {
   position: relative;
   max-width: 1300px;
@@ -874,24 +774,6 @@ h3,
   color: #555;
 }
 
-/* Mungkin tidak terpakai lagi: cek di HTML, hapus kalau tidak ada .meta / .tag */
-.prestasi-card .meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 14px;
-  font-size: 0.8rem;
-  color: #777;
-}
-.prestasi-card .tag {
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: #f6e3e3;
-  color: #8f1618;
-  font-weight: 600;
-}
-
-/* Label medali */
 .medal {
   display: inline-block;
   padding: 4px 12px;
@@ -967,7 +849,7 @@ h3,
 }
 
 /* =========================================================
-   6. LIGHTBOX DAN TOMBOL KE ATAS
+   9. LIGHTBOX DAN TOMBOL KE ATAS
    ========================================================= */
 .lightbox {
   position: fixed;
@@ -1019,7 +901,7 @@ h3,
 }
 
 /* =========================================================
-   7. ANIMASI
+   10. ANIMASI
    ========================================================= */
 @keyframes fadeUp {
   from {
@@ -1052,7 +934,6 @@ h3,
   transform: translateY(0);
 }
 
-/* hormati pengguna yang mematikan animasi */
 @media (prefers-reduced-motion: reduce) {
   .js .reveal {
     opacity: 1;
@@ -1066,8 +947,45 @@ h3,
 }
 
 /* =========================================================
-   8. RESPONSIF (urut dari layar besar ke kecil, taruh paling bawah)
+   11. RESPONSIF (dari layar besar ke kecil, taruh paling bawah)
    ========================================================= */
+
+/* --- Tablet dan HP: hero setinggi isinya, bukan 100vh --- */
+@media (max-width: 1024px) {
+  .hero-wrap {
+    min-height: auto;
+  }
+  .hero-section {
+    min-height: auto;
+    justify-content: flex-start;
+  }
+}
+
+/* --- Tablet saja --- */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-section {
+    padding: 120px 24px 50px;
+  }
+  .hero-image,
+  .hero-info-card {
+    max-width: 850px;
+  }
+  .hero-info-card {
+    margin-top: -50px;
+    padding: 20px;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+  .hero-buttons {
+    position: static;
+    margin-top: 16px;
+  }
+}
+
 @media (max-width: 992px) {
   .profile-section .member-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -1099,14 +1017,9 @@ h3,
 
 @media (max-width: 768px) {
   /* hero */
-  .hero-wrap {
-    min-height: auto;
-  }
   .hero-section {
-    min-height: auto;
-    justify-content: flex-start;
-    padding-top: 90px;
-    padding-bottom: 40px;
+    padding-top: 110px;
+    padding-bottom: 48px;
   }
   .hero-info-card {
     margin-top: -40px;
@@ -1120,6 +1033,100 @@ h3,
   .hero-buttons button {
     flex: 1;
     padding: 10px 16px;
+  }
+
+  /* jadwal */
+  .schedule-container {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+  .schedule-info {
+    max-width: 100%;
+  }
+  .schedule-table-wrapper {
+    overflow-x: auto;
+  }
+  .schedule-table {
+    min-width: 500px;
+  }
+
+  /* lokasi */
+  .location-card {
+    margin: 20px 16px 0;
+    padding: 22px 18px 20px;
+    border-radius: 20px;
+  }
+  .location-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .location-name {
+    font-size: 19px;
+  }
+  .location-button {
+    text-align: center;
+  }
+  .location-map iframe {
+    height: 260px;
+  }
+
+  /* cara bergabung */
+  .join-section {
+    margin: 24px 16px 0;
+    padding: 28px 20px 32px;
+    border-radius: 20px;
+  }
+  .join-header {
+    text-align: left;
+    margin-bottom: 28px;
+  }
+  .join-title {
+    font-size: 26px;
+  }
+  .join-steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .join-steps::before {
+    display: none;
+  }
+  .join-step {
+    display: flex;
+    gap: 16px;
+    padding: 0 0 26px;
+    text-align: left;
+  }
+  .join-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 46px;
+    bottom: 4px;
+    left: 20px;
+    border-left: 2px dashed #d9a8a8;
+  }
+  .join-step-number {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin: 0;
+    font-size: 18px;
+    box-shadow: 0 0 0 4px #fff;
+  }
+  .join-step-icon {
+    display: none;
+  }
+  .join-step h3 {
+    margin-top: 8px;
+    font-size: 17px;
+  }
+  .join-actions {
+    flex-direction: column;
+    margin-top: 12px;
+  }
+  .join-button {
+    text-align: center;
   }
 
   /* profile */
@@ -1162,12 +1169,11 @@ h3,
     font-size: 12px;
   }
   .achievements-section .stats {
-    flex-direction: row; /* sebelumnya column */
     gap: 8px;
     margin-top: 24px;
   }
   .achievements-section .stats h3 {
-    font-size: 18px; /* biar 3 item muat sebaris */
+    font-size: 18px;
     text-align: center;
   }
   .achievements-section .gallery {
@@ -1201,100 +1207,5 @@ h3,
   .achievements-section .gallery-grid {
     grid-template-columns: 1fr;
     gap: 12px;
-  }
-}
-
-.location-card {
-  max-width: 1160px;
-  margin: 24px auto 0;
-  padding: 28px 32px 32px;
-  background: #ffffff;
-  border-radius: 24px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-  box-sizing: border-box;
-}
-
-.location-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
-.location-badge {
-  display: block;
-  margin-bottom: 4px;
-  font-family: "Open Sans", sans-serif;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: #8b1a1a;
-}
-
-.location-name {
-  margin: 0;
-  font-family: "Roboto", sans-serif;
-  font-size: 22px;
-  font-weight: 700;
-  color: #2a2a2a;
-}
-
-.location-button {
-  flex: 0 0 auto;
-  padding: 11px 24px;
-  background: #ffffff;
-  border: 2px solid #8b1a1a;
-  border-radius: 999px;
-  font-family: "Roboto", sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  color: #8b1a1a;
-  text-decoration: none;
-  transition:
-    background 0.25s ease,
-    color 0.25s ease;
-}
-
-.location-button:hover {
-  background: #8b1a1a;
-  color: #ffffff;
-}
-
-.location-map {
-  border-radius: 16px;
-  overflow: hidden;
-}
-
-.location-map iframe {
-  display: block;
-  width: 100%;
-  height: 340px;
-  border: 0;
-}
-
-@media (max-width: 768px) {
-  .location-card {
-    margin: 20px 16px 0;
-    padding: 22px 18px 20px;
-    border-radius: 20px;
-  }
-
-  .location-header {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 14px;
-  }
-
-  .location-name {
-    font-size: 19px;
-  }
-
-  .location-button {
-    text-align: center;
-  }
-
-  .location-map iframe {
-    height: 260px;
   }
 }
