@@ -19,8 +19,7 @@ body {
 h1,
 h2,
 h3,
-.btn-primary,
-.btn-outline {
+.btn-primary {
   font-family: "Roboto", sans-serif;
 }
 
@@ -48,7 +47,7 @@ h3,
   font-size: 2.5rem;
   line-height: 1.2;
   color: #8f1618;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
   font-weight: 700;
 }
 
@@ -56,19 +55,80 @@ h3,
   color: #8f1618;
 }
 
+/* ---------- Visi ---------- */
+.section-label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #8f1618;
+}
+
+.visi-box {
+  margin-bottom: 26px;
+  padding: 18px 22px;
+  background: #fbeaea;
+  border-left: 4px solid #8f1618;
+  border-radius: 12px;
+  scroll-margin-top: 20px;
+}
+
 .description {
   font-size: 0.95rem;
   line-height: 1.7;
   color: #555;
-  margin-bottom: 30px;
   text-align: justify;
 }
 
-.description strong {
+.visi-box .description {
+  font-size: 1rem;
   font-weight: 600;
   color: #333;
 }
 
+/* ---------- Misi ---------- */
+.misi-block {
+  margin-bottom: 30px;
+  scroll-margin-top: 20px;
+}
+
+.misi-list {
+  list-style: none;
+  counter-reset: misi;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.misi-list li {
+  counter-increment: misi;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.misi-list li::before {
+  content: counter(misi);
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #8f1618;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ---------- Tombol ---------- */
 .btn-primary {
   display: inline-block;
   background-color: #8f1618;
@@ -84,10 +144,11 @@ h3,
 }
 
 .btn-primary:hover {
-  background-color: #8f1618;
+  background-color: #701414;
   transform: translateY(-2px);
 }
 
+/* ---------- Gambar ---------- */
 .image-content {
   flex: 1;
   display: flex;
@@ -115,6 +176,7 @@ h3,
   object-position: top center;
 }
 
+/* ---------- Animasi ---------- */
 .reveal {
   opacity: 0;
   transform: translateY(50px);
@@ -132,10 +194,14 @@ h3,
   }
 }
 
+/* ---------- HP ---------- */
 @media (max-width: 768px) {
+  .hero-section {
+    padding: 30px 16px;
+  }
+
   .container {
     flex-direction: column;
-    text-align: center;
     gap: 30px;
   }
 
@@ -146,26 +212,15 @@ h3,
 
   .image-content {
     order: 1;
-    justify-content: center;
+    width: 100%;
   }
 
   .main-title {
     font-size: 2rem;
   }
 
-  .description {
-    text-align: center;
-    font-size: 0.9rem;
-    text-align: justify;
-  }
-
   .image-wrapper {
     height: 400px;
-  }
-  .btn-primary {
-    display: block;
-    width: fit-content;
-    margin-right: auto;
-    margin-left: 0;
+    aspect-ratio: auto;
   }
 }

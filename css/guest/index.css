@@ -119,6 +119,7 @@ h3,
 /* =========================================================
    3. FITUR (3 kartu)
    ========================================================= */
+
 .features-section {
   display: flex;
   justify-content: center;
@@ -599,7 +600,7 @@ h3,
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.6);
+  color: #fff;
 }
 
 .profile-section .co-card {
@@ -1293,4 +1294,110 @@ h3,
     grid-template-columns: 1fr;
     gap: 12px;
   }
+}
+
+.intro-section {
+  padding: 80px 24px 40px;
+}
+
+.intro-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.intro-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--primary, #c8102e);
+  margin-bottom: 16px;
+}
+
+.intro-title {
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.intro-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--primary, #c8102e);
+}
+
+.intro-body {
+  padding-left: 32px;
+  border-left: 3px solid var(--primary, #c8102e);
+}
+
+.intro-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 16px;
+  color: #444;
+}
+
+.intro-points {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.intro-points li {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  font-size: 14px;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .intro-section {
+    padding: 56px 20px 24px;
+  }
+  .intro-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .intro-body {
+    padding-left: 20px;
+  }
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-social a:hover {
+  background: #fff;
+  color: #8f1618;
+  transform: translateY(-3px);
 }
