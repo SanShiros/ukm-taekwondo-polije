@@ -103,17 +103,42 @@ h3,
   display: flex;
   gap: 12px;
 }
-.hero-buttons button {
+
+.hero-buttons a {
+  display: inline-block;
   padding: 8px 32px;
   font-size: 0.9rem;
   font-weight: 600;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none;
+  text-align: center;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.2s ease;
 }
-.hero-buttons button a {
+
+/* Tombol Preview */
+.hero-buttons .btn-outline {
+  background: #fff;
+  color: #8f1618;
+  border: 1px solid #8f1618;
+}
+
+.hero-buttons .btn-outline:hover {
+  background: #8f1618;
   color: #fff;
-  text-decoration: none;
+}
+
+/* Tombol Kontak */
+.hero-buttons .btn-primary {
+  background: #8f1618;
+  color: #fff;
+  border: 1px solid #8f1618;
+}
+
+.hero-buttons .btn-primary:hover {
+  background: #701414;
+  color: #fff;
 }
 
 /* =========================================================
