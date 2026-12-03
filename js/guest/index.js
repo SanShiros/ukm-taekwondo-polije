@@ -109,17 +109,45 @@ const counterIO = new IntersectionObserver(
 );
 document.querySelectorAll("[data-count]").forEach((el) => counterIO.observe(el));
 
-// ====== LIGHTBOX GALERI ======
-const lightbox = document.getElementById("lightbox");
-const lbImg = lightbox.querySelector("img");
-document.querySelectorAll(".gallery-grid img").forEach((img) => {
-  img.addEventListener("click", () => {
-    lbImg.src = img.src;
+// ====== LIGHTBOX GALERI (dengan deskripsi) ======
+(() => {
+  const lightbox = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lightboxImg");
+  const lbTitle = document.getElementById("lightboxTitle");
+  const lbDesc = document.getElementById("lightboxDesc");
+  const lbClose = document.getElementById("lightboxClose");
+  let lastFocused = null;
+
+  function openLightbox(item) {
+    const img = item.querySelector("img");
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt;
+    lbTitle.textContent = item.dataset.title || "";
+    lbDesc.textContent = item.dataset.desc || "";
+    lastFocused = item;
     lightbox.classList.add("open");
+    document.body.style.overflow = "hidden";
+    lbClose.focus();
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocused) lastFocused.focus();
+  }
+
+  document.querySelectorAll(".gallery-item").forEach((item) => {
+    item.addEventListener("click", () => openLightbox(item));
   });
-});
-lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
-document.addEventListener("keydown", (e) => e.key === "Escape" && lightbox.classList.remove("open"));
+
+  lbClose.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox(); // klik area gelap
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
+})();
 
 // ====== TOMBOL KE ATAS ======
 const toTop = document.getElementById("toTop");

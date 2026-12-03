@@ -900,20 +900,23 @@ h3,
 .achievements-section .gallery {
   max-width: 1300px;
   margin: 0 auto;
-  padding: 32px 24px 48px;
+  padding: 48px 24px 48px;
 }
 
-/* judul disembunyikan secara visual, tetap terbaca screen reader */
-.achievements-section .gallery h2 {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+/* judul galeri (sekarang terlihat) */
+.achievements-section .gallery .gallery-title {
+  margin: 0 0 6px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: #8f1618;
+}
+.achievements-section .gallery .gallery-hint {
+  margin: 0 0 28px;
+  font-size: 14px;
+  text-align: center;
+  color: #5c5c5c;
 }
 
 .achievements-section .gallery-grid {
@@ -921,17 +924,52 @@ h3,
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
+
+/* item galeri (button pembungkus gambar) */
+.gallery-item {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+.gallery-item:focus-visible {
+  outline: 3px solid #8f1618;
+  outline-offset: 3px;
+}
 .achievements-section .gallery-grid img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-  border-radius: 2px;
-  cursor: zoom-in;
   transition: transform 0.2s;
 }
-.achievements-section .gallery-grid img:hover {
+.gallery-item:hover img {
   transform: scale(1.03);
+}
+
+/* ikon kecil sebagai petunjuk bisa diklik */
+.gallery-item::after {
+  content: "i";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(143, 22, 24, 0.9);
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: italic;
+  pointer-events: none;
 }
 
 /* =========================================================
@@ -944,6 +982,8 @@ h3,
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
   background: rgba(0, 0, 0, 0.85);
   opacity: 0;
   pointer-events: none;
@@ -953,10 +993,58 @@ h3,
   opacity: 1;
   pointer-events: auto;
 }
-.lightbox img {
-  max-width: 90%;
-  max-height: 85vh;
+
+.lightbox-figure {
+  margin: 0;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 65vh;
   border-radius: 8px;
+}
+.lightbox-figure figcaption {
+  width: 100%;
+  margin-top: 16px;
+  padding: 16px 20px;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 4px solid #8f1618;
+}
+.lightbox-figure figcaption h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #8f1618;
+}
+.lightbox-figure figcaption p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close:hover {
+  background: #fff;
+  color: #8f1618;
 }
 
 .to-top {
@@ -1033,7 +1121,106 @@ h3,
 }
 
 /* =========================================================
-   11. RESPONSIF (dari layar besar ke kecil, taruh paling bawah)
+   11. INTRO (TENTANG SEOGI)
+   ========================================================= */
+.intro-section {
+  padding: 80px 24px 40px;
+}
+
+.intro-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.intro-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--primary, #c8102e);
+  margin-bottom: 16px;
+}
+
+.intro-title {
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.intro-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--primary, #c8102e);
+}
+
+.intro-body {
+  padding-left: 32px;
+  border-left: 3px solid var(--primary, #c8102e);
+}
+
+.intro-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 16px;
+  color: #444;
+}
+
+.intro-points {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.intro-points li {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* =========================================================
+   12. FOOTER SOSIAL
+   ========================================================= */
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-social a:hover {
+  background: #fff;
+  color: #8f1618;
+  transform: translateY(-3px);
+}
+
+/* =========================================================
+   13. RESPONSIF (dari layar besar ke kecil, taruh paling bawah)
    ========================================================= */
 
 /* --- Tablet dan HP: hero setinggi isinya, bukan 100vh --- */
@@ -1102,6 +1289,18 @@ h3,
 }
 
 @media (max-width: 768px) {
+  /* intro */
+  .intro-section {
+    padding: 56px 20px 24px;
+  }
+  .intro-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .intro-body {
+    padding-left: 20px;
+  }
+
   /* hero */
   .hero-section {
     padding-top: 110px;
@@ -1263,7 +1462,10 @@ h3,
     text-align: center;
   }
   .achievements-section .gallery {
-    padding: 24px 16px 40px;
+    padding: 32px 16px 40px;
+  }
+  .achievements-section .gallery .gallery-title {
+    font-size: 24px;
   }
 }
 
@@ -1294,110 +1496,4 @@ h3,
     grid-template-columns: 1fr;
     gap: 12px;
   }
-}
-
-.intro-section {
-  padding: 80px 24px 40px;
-}
-
-.intro-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 48px;
-  align-items: start;
-}
-
-.intro-badge {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--primary, #c8102e);
-  margin-bottom: 16px;
-}
-
-.intro-title {
-  font-family: "Newsreader", serif;
-  font-weight: 500;
-  font-size: clamp(28px, 4vw, 44px);
-  line-height: 1.15;
-  margin: 0;
-}
-
-.intro-title em {
-  font-style: italic;
-  font-weight: 400;
-  color: var(--primary, #c8102e);
-}
-
-.intro-body {
-  padding-left: 32px;
-  border-left: 3px solid var(--primary, #c8102e);
-}
-
-.intro-body p {
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 0 0 16px;
-  color: #444;
-}
-
-.intro-points {
-  list-style: none;
-  padding: 0;
-  margin: 24px 0 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.intro-points li {
-  padding: 8px 16px;
-  border: 1px solid #ddd;
-  border-radius: 999px;
-  font-size: 14px;
-  background: #fff;
-}
-
-@media (max-width: 768px) {
-  .intro-section {
-    padding: 56px 20px 24px;
-  }
-  .intro-container {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-  .intro-body {
-    padding-left: 20px;
-  }
-}
-
-.footer-social {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.footer-social a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  color: #fff;
-  background: rgba(255, 255, 255, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  transition:
-    background 0.25s ease,
-    color 0.25s ease,
-    transform 0.25s ease;
-}
-
-.footer-social a:hover {
-  background: #fff;
-  color: #8f1618;
-  transform: translateY(-3px);
 }
