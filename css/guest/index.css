@@ -588,49 +588,96 @@ h3,
 /* --- Struktur anggota --- */
 .profile-section .member-structure {
   margin-top: 28px;
+  padding: 48px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #8f1618 0%, #6e1012 100%);
 }
-.profile-section .member-structure .section-title {
-  text-align: center;
-  font-size: 28px;
+
+.profile-section .eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
 }
-.profile-section .member-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
-  margin-top: 16px;
+
+.profile-section .co-card {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  margin-top: 28px;
 }
-.profile-section .member-card {
-  position: relative;
+
+.profile-section .co-photo {
+  flex: 0 0 240px;
   aspect-ratio: 3 / 4;
   overflow: hidden;
-  border-radius: 4px;
+  border-radius: 20px;
   background: #8f1618;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
-.profile-section .member-card img {
+.profile-section .co-photo img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
 }
-.profile-section .member-info {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 18px 6px 6px;
-  text-align: center;
+
+.profile-section .co-text {
+  max-width: 520px;
+}
+
+.profile-section .co-role {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
   color: #fff;
-  background: linear-gradient(to top, rgba(143, 22, 24, 0.95) 30%, rgba(143, 22, 24, 0));
 }
-.profile-section .member-info h4 {
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.2;
+
+.profile-section .co-text h4 {
+  margin: 18px 0 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #fff;
 }
-.profile-section .member-info p {
-  font-size: 9px;
-  line-height: 1.3;
+
+.profile-section .co-divider {
+  width: 48px;
+  height: 2px;
+  margin: 24px 0;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.profile-section .co-quote {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 720px) {
+  .profile-section .member-structure {
+    padding: 28px;
+  }
+  .profile-section .co-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+  .profile-section .co-photo {
+    flex-basis: auto;
+    width: 220px;
+  }
 }
 
 /* =========================================================
@@ -774,6 +821,24 @@ h3,
   color: #555;
 }
 
+.prestasi-card .meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+.prestasi-card .tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fbeaea;
+  color: #8f1618;
+  font-size: 12px;
+  font-weight: 600;
+}
+
 .medal {
   display: inline-block;
   padding: 4px 12px;
@@ -808,6 +873,26 @@ h3,
 .btn-more:hover {
   background: #8f1618;
   color: #fff;
+}
+
+.prestasi-empty {
+  grid-column: 1 / -1; /* biar melebar penuh walau grid-nya 3 kolom */
+  padding: 48px 24px;
+  text-align: center;
+  border: 1px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  color: #fff; /* ganti ke warna gelap kalau background section-nya terang */
+}
+.prestasi-empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+.prestasi-empty-desc {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.75;
+  color: #1a1a1a;
 }
 
 /* --- Galeri --- */

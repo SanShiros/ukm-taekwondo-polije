@@ -1,9 +1,9 @@
 const FOTO_DEFAULT = "/ukm-taekwondo-polije/assets/images/kegiatan.jpeg";
 
 const prestasi = [
-  { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: " Regional", medali: "Emas", foto: "../assets/images/Podium5.jpeg" },
-  { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: " Regional", medali: "Emas", foto: "../assets/images/Podium4.jpeg" },
-  { judul: "Piagam,", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: " Regional", medali: "Emas", foto: "../assets/images/Podium3.jpeg" },
+  { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: "Regional", medali: "Emas", foto: "../assets/images/Podium5.jpeg" },
+  { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: "Regional", medali: "Emas", foto: "../assets/images/Podium4.jpeg" },
+  { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: "Regional", medali: "Emas", foto: "../assets/images/Podium3.jpeg" },
 ];
 
 const PER_PAGE = 3;
@@ -38,7 +38,18 @@ const observe = (root = document) => root.querySelectorAll(".reveal:not(.in)").f
 
 // ====== RENDER PRESTASI ======
 function renderPrestasi() {
-  const list = prestasi.filter((p) => filter === "Semua" || p.level === filter);
+  const list = prestasi.filter((p) => filter === "Semua" || p.level.trim() === filter);
+
+  if (list.length === 0) {
+    grid.innerHTML = `
+      <div class="prestasi-empty">
+        <p class="prestasi-empty-title">Belum ada data yang sesuai</p>
+        <p class="prestasi-empty-desc">Prestasi kategori ${filter} akan segera ditambahkan.</p>
+      </div>`;
+    moreBtn.style.display = "none";
+    return;
+  }
+
   grid.innerHTML = list
     .slice(0, shown)
     .map(
@@ -56,6 +67,7 @@ function renderPrestasi() {
       </article>`,
     )
     .join("");
+
   moreBtn.style.display = list.length > shown ? "inline-block" : "none";
   observe(grid);
 }
