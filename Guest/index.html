@@ -19,6 +19,10 @@
 
   <body>
     <div class="hero-wrap">
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-01] NAVBAR                                          ║
+           ║  Screenshot: bar menu paling atas (Beranda s/d Daftar)   ║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <nav class="navbar" id="navbar">
         <div class="navbar-logo">
           <img class="logo-icon" src="../assets/images/logo.png" alt="Logo SEOGI" />
@@ -44,51 +48,13 @@
           </div>
         </div>
       </nav>
-
-      <script>
-        document.addEventListener("DOMContentLoaded", () => {
-          const hamburger = document.getElementById("hamburger");
-          const navContent = document.getElementById("nav-content");
-          const links = document.querySelectorAll('.navbar-menu a[href^="#"]');
-          const indicator = document.querySelector(".nav-indicator");
-
-          hamburger.addEventListener("click", () => navContent.classList.toggle("active"));
-          links.forEach((a) => a.addEventListener("click", () => navContent.classList.remove("active")));
-
-          function moveIndicator() {
-            const active = document.querySelector(".navbar-menu a.active");
-            if (!active) return;
-            indicator.style.width = active.offsetWidth + "px";
-            indicator.style.transform = `translateX(${active.offsetLeft}px)`;
-          }
-
-          function setActive(id) {
-            links.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === "#" + id));
-            moveIndicator();
-          }
-
-          const spy = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((e) => {
-                if (e.isIntersecting) setActive(e.target.id);
-              });
-            },
-            {
-              rootMargin: "-45% 0px -50% 0px",
-            },
-          );
-
-          links.forEach((a) => {
-            const target = document.querySelector(a.getAttribute("href"));
-            if (target) spy.observe(target);
-          });
-
-          moveIndicator();
-          window.addEventListener("load", moveIndicator); // setelah font selesai dimuat
-          window.addEventListener("resize", moveIndicator);
-        });
-      </script>
+      <!-- ══════════════════ /SS-01 NAVBAR ══════════════════ -->
       <main>
+        <!-- ╔══════════════════════════════════════════════════════════╗
+             ║  [SS-02] HERO / BERANDA  (#home)                         ║
+             ║  Screenshot: foto utama + kartu judul + 2 tombol         ║
+             ║  Revisi terkait: link tombol "Lihat Preview" & "Kontak"  ║
+             ╚══════════════════════════════════════════════════════════╝ -->
         <section id="home" class="hero-section">
           <div class="hero-image">
             <img src="../assets/images/Main.png" alt="Anggota UKM Taekwondo Polije" />
@@ -106,9 +72,15 @@
             </div>
           </div>
         </section>
+        <!-- ══════════════════ /SS-02 HERO ══════════════════ -->
       </main>
     </div>
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-03] TENTANG SEOGI  (#about-seogi)                   ║
+         ║  Screenshot: judul + paragraf + 3 poin keunggulan        ║
+         ║  Revisi terkait: deskripsi singkat SEOGI                 ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <section class="intro-section" id="about-seogi">
       <div class="intro-container">
         <div class="intro-head reveal">
@@ -136,8 +108,15 @@
         </div>
       </div>
     </section>
+    <!-- ══════════════════ /SS-03 TENTANG SEOGI ══════════════════ -->
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-04] FITUR / 3 KARTU MERAH                           ║
+         ║  Screenshot: ketiga kartu sejajar                        ║
+         ║  Revisi terkait: kapital "Anda", ejaan "karier"          ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <section class="features-section">
+      <!-- Kartu 1: Belajar dari ahli -->
       <div class="feature-card reveal" data-delay="0">
         <div class="feature-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" overflow="visible">
@@ -152,6 +131,7 @@
         <p>Kami menyediakan instruktur berpengalaman.</p>
       </div>
 
+      <!-- Kartu 2: Dapatkan Sertifikat -->
       <div class="feature-card reveal" data-delay="120">
         <div class="feature-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" overflow="visible">
@@ -182,6 +162,7 @@
         <p>Dapatkan sertifikat untuk kelancaran karier Anda</p>
       </div>
 
+      <!-- Kartu 3: Jadilah Juara -->
       <div class="feature-card reveal" data-delay="240">
         <div class="feature-icon">
           <svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" overflow="visible">
@@ -212,7 +193,13 @@
         <p>Membentuk karakter juara dan meraih juara di lomba</p>
       </div>
     </section>
+    <!-- ══════════════════ /SS-04 FITUR ══════════════════ -->
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-05] JADWAL LATIHAN  (#schedule)                     ║
+         ║  Screenshot: kartu putih berisi tabel jadwal             ║
+         ║  Revisi terkait: Senin → Selasa + rentang jam            ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <section class="schedule-section" id="schedule">
       <div class="schedule-container">
         <div class="schedule-info">
@@ -247,6 +234,12 @@
         </div>
       </div>
     </section>
+    <!-- ══════════════════ /SS-05 JADWAL LATIHAN ══════════════════ -->
+
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-06] LOKASI LATIHAN                                  ║
+         ║  Screenshot: kartu nama GOR + peta Google Maps           ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <div class="location-card reveal">
       <div class="location-header">
         <div class="location-text">
@@ -259,7 +252,13 @@
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.423232204697!2d113.71782241117528!3d-8.160043081723252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695b5f21169ef%3A0x4b3d6533700e7442!2sGOR%20DJOEANG%2045!5e0!3m2!1sen!2sid!4v1796042614898!5m2!1sen!2sid" title="Peta lokasi latihan UKM Taekwondo Polije" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
     </div>
+    <!-- ══════════════════ /SS-06 LOKASI LATIHAN ══════════════════ -->
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-07] CARA BERGABUNG  (#join)                         ║
+         ║  Screenshot: 3 langkah + 2 tombol di bawahnya            ║
+         ║  Revisi terkait: hari latihan di langkah 2 (Selasa)      ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <div class="join-section" id="join">
       <div class="join-header reveal">
         <span class="join-badge">LANGKAH MUDAH</span>
@@ -268,6 +267,7 @@
       </div>
 
       <div class="join-steps">
+        <!-- Langkah 1 -->
         <div class="join-step reveal" data-delay="0">
           <div class="join-step-number">1</div>
           <div class="join-step-body">
@@ -283,6 +283,7 @@
           </div>
         </div>
 
+        <!-- Langkah 2 -->
         <div class="join-step reveal" data-delay="120">
           <div class="join-step-number">2</div>
           <div class="join-step-body">
@@ -298,6 +299,7 @@
           </div>
         </div>
 
+        <!-- Langkah 3 -->
         <div class="join-step reveal" data-delay="240">
           <div class="join-step-number">3</div>
           <div class="join-step-body">
@@ -320,8 +322,13 @@
         <a href="https://chat.whatsapp.com/CoTqlbooJhC9nyjXF2wuIt?s=sh&p=a&iam=2" class="join-button join-button-outline">Tanya via WhatsApp</a>
       </div>
     </div>
+    <!-- ══════════════════ /SS-07 CARA BERGABUNG ══════════════════ -->
 
     <section id="profile" class="profile-section">
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-08] PROFIL: SEJARAH SINGKAT                         ║
+           ║  Screenshot: logo UKM + teks sejarah + tombol visi misi  ║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <div class="history reveal">
         <div class="org-logo">
           <img src="../assets/images/LogoUKM.png" alt="Logo UKM Taekwondo Polije" loading="lazy" decoding="async" />
@@ -335,7 +342,14 @@
           </div>
         </div>
       </div>
+      <!-- ══════════════════ /SS-08 SEJARAH SINGKAT ══════════════════ -->
 
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-09] PROFIL: STRUKTUR ORGANISASI                     ║
+           ║  Screenshot: kotak merah berisi 1 kartu besar Koordinator║
+           ║  Revisi terkait: kartu tunggal, Ketua tampil duluan,     ║
+           ║  kontras warna & gaya judul "Struktur Organisasi"        ║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <div class="member-structure">
         <span class="eyebrow">Struktur Organisasi</span>
         <div class="co-card reveal" data-delay="300">
@@ -350,9 +364,14 @@
           </div>
         </div>
       </div>
+      <!-- ══════════════════ /SS-09 STRUKTUR ORGANISASI ══════════════════ -->
     </section>
 
     <section id="achievements-gallery" class="achievements-section">
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-10] PRESTASI: HEADER & ANGKA STATISTIK              ║
+           ║  Screenshot: banner merah (judul, deskripsi, 20+ / 100+) ║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <div class="achievements-header">
         <h2 class="reveal">Prestasi & Galeri</h2>
         <p class="reveal" data-delay="100">Dedikasi, kerja keras, dan jejak langkah perjuangan atlet UKM Taekwondo Polije dalam mengukir prestasi serta mengabadikan momen kebersamaan.</p>
@@ -367,7 +386,15 @@
           </h3>
         </div>
       </div>
+      <!-- ══════════════════ /SS-10 PRESTASI HEADER ══════════════════ -->
 
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-11] PRESTASI: FILTER & KARTU PIAGAM                 ║
+           ║  Screenshot: tombol filter + kartu prestasi              ║
+           ║  (kartu diisi lewat index.js, bukan di HTML)             ║
+           ║  Tip: klik filter "Nasional"/"Kampus" untuk menangkap    ║
+           ║  tampilan data kosong (revisi "Prestasi belum ditemukan")║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <div class="prestasi">
         <div class="prestasi-filter" id="prestasiFilter">
           <button class="chip active" data-filter="Semua">Semua</button>
@@ -378,39 +405,58 @@
         <div class="prestasi-grid" id="prestasiGrid"></div>
         <button class="btn-more" id="prestasiMore">Lihat lebih banyak</button>
       </div>
+      <!-- ══════════════════ /SS-11 PRESTASI FILTER & KARTU ══════════════════ -->
 
+      <!-- ╔══════════════════════════════════════════════════════════╗
+           ║  [SS-12] GALERI FOTO                                     ║
+           ║  Screenshot: judul galeri + 6 foto dokumentasi           ║
+           ║  Revisi terkait: pemisah foto piagam vs foto biasa,      ║
+           ║  label singkat di tiap foto                              ║
+           ╚══════════════════════════════════════════════════════════╝ -->
       <div class="gallery">
         <h2 class="gallery-title">Galeri UKM Taekwondo POLIJE</h2>
         <p class="gallery-hint">Klik foto untuk melihat keterangan kegiatan.</p>
 
         <div class="gallery-grid">
+          <!-- Foto 1 -->
           <button type="button" class="gallery-item reveal" data-title="Latihan & Kebersamaan Anggota" data-desc="Momen kebersamaan dan pemanasan santai para anggota UKM Taekwondo POLIJE sebelum memulai sesi latihan.">
             <img src="../assets/images/Fotbar1.jpeg" alt="Kebersamaan anggota UKM Taekwondo sebelum latihan" loading="lazy" decoding="async" />
           </button>
 
+          <!-- Foto 2 -->
           <button type="button" class="gallery-item reveal" data-title="Selebrasi Medali Kejuaraan" data-desc="Ekspresi bangga para atlet UKM Taekwondo POLIJE setelah berhasil meraih medali di ajang kejuaraan.">
             <img src="../assets/images/Fotbar2.jpeg" alt="Atlet UKM Taekwondo memamerkan medali kejuaraan" loading="lazy" decoding="async" />
           </button>
 
+          <!-- Foto 3 -->
           <button type="button" class="gallery-item reveal" data-title="Danlanud Iswahjudi Taekwondo Championship" data-desc="Kontingen UKM Taekwondo POLIJE berpose bersama piagam penghargaan dan bendera kebanggaan usai bertanding di Danlanud Iswahjudi Taekwondo Championship.">
             <img src="../assets/images/Fotbar3.jpeg" alt="Tim UKM Taekwondo di Danlanud Iswahjudi Taekwondo Championship" loading="lazy" decoding="async" />
           </button>
 
+          <!-- Foto 4 -->
           <button type="button" class="gallery-item reveal" data-title="Skuad Peraih Medali" data-desc="Foto bersama para atlet peraih medali dengan seragam dobok lengkap di luar arena pertandingan.">
             <img src="../assets/images/Fotbar4.jpeg" alt="Skuad peraih medali UKM Taekwondo POLIJE" loading="lazy" decoding="async" />
           </button>
 
+          <!-- Foto 5 -->
           <button type="button" class="gallery-item reveal" data-title="Tim Atlet & Official" data-desc="Kebersamaan tim atlet bersama pelatih dan official pendamping usai menyelesaikan rangkaian pertandingan.">
             <img src="../assets/images/Fotbar5.jpeg" alt="Tim atlet dan official UKM Taekwondo POLIJE" loading="lazy" decoding="async" />
           </button>
 
+          <!-- Foto 6 -->
           <button type="button" class="gallery-item reveal" data-title="Latihan Gabungan & Ujian Kenaikan Tingkat" data-desc="Seluruh anggota UKM Taekwondo POLIJE dari berbagai tingkatan sabuk berfoto bersama di atas matras GOR setelah sesi latihan gabungan.">
             <img src="../assets/images/kegiatan.jpeg" alt="Foto bersama seluruh anggota UKM Taekwondo POLIJE di GOR" loading="lazy" decoding="async" />
           </button>
         </div>
       </div>
+      <!-- ══════════════════ /SS-12 GALERI FOTO ══════════════════ -->
     </section>
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-13] LIGHTBOX (POPUP FOTO) & TOMBOL KE ATAS          ║
+         ║  Screenshot: klik salah satu foto galeri, popup muncul   ║
+         ║  dengan judul + keterangan. Tombol ↑ muncul saat scroll. ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
       <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
       <figure class="lightbox-figure">
@@ -422,7 +468,13 @@
       </figure>
     </div>
     <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+    <!-- ══════════════════ /SS-13 LIGHTBOX & TO-TOP ══════════════════ -->
 
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  [SS-14] FOOTER                                          ║
+         ║  Screenshot: blok footer paling bawah                    ║
+         ║  Revisi terkait: tautan media sosial resmi               ║
+         ╚══════════════════════════════════════════════════════════╝ -->
     <footer>
       <div class="footer-container">
         <div class="footer-top">
@@ -441,6 +493,7 @@
           </div>
         </div>
 
+        <!-- Ikon media sosial -->
         <div class="footer-social">
           <a href="https://www.instagram.com/seogi.polije?utm_source=qr&bqrl=a3I0MHVmamRucTNp" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
@@ -462,6 +515,8 @@
           </a>
         </div>
         <hr class="footer-divider" />
+
+        <!-- Tautan legal + hak cipta -->
         <div class="footer-bottom">
           <p>
             <a href="../Guest/legal/terms.html">Syarat & Ketentuan Website</a>
@@ -477,6 +532,8 @@
         </div>
       </div>
     </footer>
+    <!-- ══════════════════ /SS-14 FOOTER ══════════════════ -->
+
     <script src="../js/guest/index.js"></script>
   </body>
 </html>

@@ -173,3 +173,40 @@ h3,
     padding-right: 0;
   }
 }
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-14] FOOTER: IKON MEDIA SOSIAL                       ║
+   ║  (gaya footer lainnya ada di footer.css)                 ║
+   ║  Ikon baru otomatis ikut gaya ini                        ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   12. FOOTER SOSIAL
+   ========================================================= */
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-social a:hover {
+  background: #fff;
+  color: #8f1618;
+  transform: translateY(-3px);
+}
+/* ══════════════════ /SS-14 FOOTER SOSIAL ══════════════════ */

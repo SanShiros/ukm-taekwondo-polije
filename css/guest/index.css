@@ -1,7 +1,27 @@
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;700;900&display=swap");
 
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║  PETA KODE SS (cocok dengan komentar di index.html)          ║
+   ║                                                              ║
+   ║  [SS-02] Hero / Beranda          → bagian 2                  ║
+   ║  [SS-03] Tentang SEOGI           → bagian 11                 ║
+   ║  [SS-04] Fitur (3 kartu)         → bagian 3                  ║
+   ║  [SS-05] Jadwal latihan          → bagian 4                  ║
+   ║  [SS-06] Lokasi latihan          → bagian 5                  ║
+   ║  [SS-07] Cara bergabung          → bagian 6                  ║
+   ║  [SS-08] Profil: sejarah         → bagian 7 (sub atas)       ║
+   ║  [SS-09] Profil: struktur org.   → bagian 7 (sub bawah)      ║
+   ║  [SS-10] Prestasi: header        → bagian 8 (sub 1)          ║
+   ║  [SS-11] Prestasi: filter+kartu  → bagian 8 (sub 2)          ║
+   ║  [SS-12] Galeri foto             → bagian 8 (sub 3)          ║
+   ║  [SS-13] Lightbox + tombol atas  → bagian 9                  ║
+   ║  [SS-14] Footer (ikon sosial)    → bagian 12                 ║
+   ║  Global: bagian 1 (dasar), 10 (animasi)                      ║
+   ║  Responsif semua bagian: bagian 13 (tiap blok diberi tag SS) ║
+   ╚══════════════════════════════════════════════════════════════╝ */
+
 /* =========================================================
-   1. DASAR
+   1. DASAR  [GLOBAL]
    ========================================================= */
 body {
   margin: 0;
@@ -36,6 +56,11 @@ h3,
   color: #fff;
 }
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-02] HERO / BERANDA                                  ║
+   ║  Ubah di sini: foto utama, kartu judul, tombol           ║
+   ║  Lihat Preview & Kontak                                  ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    2. HERO
    ========================================================= */
@@ -140,7 +165,11 @@ h3,
   background: #701414;
   color: #fff;
 }
+/* ══════════════════ /SS-02 HERO ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-04] FITUR / 3 KARTU MERAH                           ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    3. FITUR (3 kartu)
    ========================================================= */
@@ -214,7 +243,12 @@ h3,
   line-height: 1.5;
   color: #e2e2e2;
 }
+/* ══════════════════ /SS-04 FITUR ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-05] JADWAL LATIHAN                                  ║
+   ║  Ubah di sini: kartu putih, tabel jadwal, tombol WA      ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    4. JADWAL LATIHAN
    ========================================================= */
@@ -322,7 +356,12 @@ h3,
   background: #a00000;
   transform: translateY(-2px);
 }
+/* ══════════════════ /SS-05 JADWAL LATIHAN ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-06] LOKASI LATIHAN                                  ║
+   ║  Ubah di sini: kartu lokasi, tombol Maps, ukuran peta    ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    5. LOKASI
    ========================================================= */
@@ -390,7 +429,12 @@ h3,
   height: 340px;
   border: 0;
 }
+/* ══════════════════ /SS-06 LOKASI ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-07] CARA BERGABUNG                                  ║
+   ║  Ubah di sini: 3 langkah, garis putus-putus, 2 tombol    ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    6. CARA BERGABUNG
    ========================================================= */
@@ -545,9 +589,10 @@ h3,
   background: #8b1a1a;
   color: #fff;
 }
+/* ══════════════════ /SS-07 CARA BERGABUNG ══════════════════ */
 
 /* =========================================================
-   7. PROFILE
+   7. PROFILE  (dibagi 2: SS-08 sejarah, SS-09 struktur)
    ========================================================= */
 .profile-section {
   max-width: 1200px;
@@ -563,6 +608,9 @@ h3,
   color: #8f1618;
 }
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-08] PROFIL: SEJARAH SINGKAT                         ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* --- Sejarah singkat --- */
 .profile-section .history {
   display: flex;
@@ -610,7 +658,13 @@ h3,
   text-decoration: none;
   transition: all 0.2s ease;
 }
+/* ══════════════════ /SS-08 SEJARAH ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-09] PROFIL: STRUKTUR ORGANISASI                     ║
+   ║  Ubah di sini: kotak merah, kartu Koordinator,           ║
+   ║  kontras warna & gaya judul "Struktur Organisasi"        ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* --- Struktur anggota --- */
 .profile-section .member-structure {
   margin-top: 28px;
@@ -691,6 +745,7 @@ h3,
   color: rgba(255, 255, 255, 0.85);
 }
 
+/* [SS-09] responsif khusus kartu Koordinator */
 @media (max-width: 720px) {
   .profile-section .member-structure {
     padding: 28px;
@@ -705,15 +760,20 @@ h3,
     width: 220px;
   }
 }
+/* ══════════════════ /SS-09 STRUKTUR ORGANISASI ══════════════════ */
 
 /* =========================================================
-   8. PRESTASI DAN GALERI
+   8. PRESTASI DAN GALERI  (dibagi 3: SS-10, SS-11, SS-12)
    ========================================================= */
 .achievements-section {
   width: 100%;
   background: #fff;
 }
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-10] PRESTASI: HEADER & ANGKA STATISTIK              ║
+   ║  Ubah di sini: banner merah, judul, 20+ Medali / 100+    ║
+   ╚══════════════════════════════════════════════════════════╝ */
 .achievements-section .achievements-header {
   padding: 38px 44px 100px;
   background: #8f1618;
@@ -747,7 +807,13 @@ h3,
   line-height: 1.2;
   white-space: nowrap;
 }
+/* ══════════════════ /SS-10 PRESTASI HEADER ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-11] PRESTASI: FILTER & KARTU PIAGAM                 ║
+   ║  Ubah di sini: tombol filter, kartu prestasi, medali,    ║
+   ║  tampilan data kosong (.prestasi-empty)                  ║
+   ╚══════════════════════════════════════════════════════════╝ */
 .achievements-section .prestasi {
   position: relative;
   max-width: 1300px;
@@ -920,7 +986,13 @@ h3,
   opacity: 0.75;
   color: #1a1a1a;
 }
+/* ══════════════════ /SS-11 PRESTASI FILTER & KARTU ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-12] GALERI FOTO                                     ║
+   ║  Ubah di sini: judul galeri, grid foto, ikon "i",        ║
+   ║  (tambah label foto & pemisah piagam di sini)            ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* --- Galeri --- */
 .achievements-section .gallery {
   max-width: 1300px;
@@ -996,7 +1068,11 @@ h3,
   font-style: italic;
   pointer-events: none;
 }
+/* ══════════════════ /SS-12 GALERI FOTO ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-13] LIGHTBOX (POPUP FOTO) & TOMBOL KE ATAS          ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    9. LIGHTBOX DAN TOMBOL KE ATAS
    ========================================================= */
@@ -1098,9 +1174,10 @@ h3,
 .to-top:hover {
   background: #701414;
 }
+/* ══════════════════ /SS-13 LIGHTBOX & TO-TOP ══════════════════ */
 
 /* =========================================================
-   10. ANIMASI
+   10. ANIMASI  [GLOBAL: muncul saat scroll + fade hero]
    ========================================================= */
 @keyframes fadeUp {
   from {
@@ -1145,6 +1222,10 @@ h3,
   }
 }
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-03] TENTANG SEOGI                                   ║
+   ║  Ubah di sini: judul besar, garis merah, 3 poin pil      ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    11. INTRO (TENTANG SEOGI)
    ========================================================= */
@@ -1212,7 +1293,13 @@ h3,
   font-size: 14px;
   background: #fff;
 }
+/* ══════════════════ /SS-03 TENTANG SEOGI ══════════════════ */
 
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-14] FOOTER: IKON MEDIA SOSIAL                       ║
+   ║  (gaya footer lainnya ada di footer.css)                 ║
+   ║  Ikon baru otomatis ikut gaya ini                        ║
+   ╚══════════════════════════════════════════════════════════╝ */
 /* =========================================================
    12. FOOTER SOSIAL
    ========================================================= */
@@ -1243,12 +1330,15 @@ h3,
   color: #8f1618;
   transform: translateY(-3px);
 }
+/* ══════════════════ /SS-14 FOOTER SOSIAL ══════════════════ */
 
 /* =========================================================
    13. RESPONSIF (dari layar besar ke kecil, taruh paling bawah)
+   Tiap blok diberi tag SS supaya gampang dicari
    ========================================================= */
 
 /* --- Tablet dan HP: hero setinggi isinya, bukan 100vh --- */
+/* [SS-02] */
 @media (max-width: 1024px) {
   .hero-wrap {
     min-height: auto;
@@ -1260,6 +1350,7 @@ h3,
 }
 
 /* --- Tablet saja --- */
+/* [SS-02] */
 @media (min-width: 769px) and (max-width: 1024px) {
   .hero-section {
     padding: 120px 24px 50px;
@@ -1284,6 +1375,7 @@ h3,
   }
 }
 
+/* [SS-09] grid anggota (class lama, kemungkinan tidak terpakai lagi) + [SS-11] [SS-12] [SS-10] */
 @media (max-width: 992px) {
   .profile-section .member-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -1297,6 +1389,7 @@ h3,
   }
 }
 
+/* [SS-04] */
 @media (max-width: 900px) {
   .features-section {
     gap: 15px;
@@ -1313,8 +1406,9 @@ h3,
   }
 }
 
+/* HP (di bawah 768px): isinya per bagian, lihat tag SS di tiap komentar */
 @media (max-width: 768px) {
-  /* intro */
+  /* [SS-03] intro */
   .intro-section {
     padding: 56px 20px 24px;
   }
@@ -1326,7 +1420,7 @@ h3,
     padding-left: 20px;
   }
 
-  /* hero */
+  /* [SS-02] hero */
   .hero-section {
     padding-top: 110px;
     padding-bottom: 48px;
@@ -1345,7 +1439,7 @@ h3,
     padding: 10px 16px;
   }
 
-  /* jadwal */
+  /* [SS-05] jadwal */
   .schedule-container {
     flex-direction: column;
     padding: 30px 20px;
@@ -1361,7 +1455,7 @@ h3,
     min-width: 500px;
   }
 
-  /* lokasi */
+  /* [SS-06] lokasi */
   .location-card {
     margin: 20px 16px 0;
     padding: 22px 18px 20px;
@@ -1382,7 +1476,7 @@ h3,
     height: 260px;
   }
 
-  /* cara bergabung */
+  /* [SS-07] cara bergabung */
   .join-section {
     margin: 24px 16px 0;
     padding: 28px 20px 32px;
@@ -1439,7 +1533,7 @@ h3,
     text-align: center;
   }
 
-  /* profile */
+  /* [SS-08] [SS-09] profile */
   .profile-section {
     padding: 24px 16px 40px;
   }
@@ -1468,7 +1562,7 @@ h3,
     font-size: 24px;
   }
 
-  /* prestasi dan galeri */
+  /* [SS-10] [SS-12] prestasi dan galeri */
   .achievements-section .achievements-header {
     padding: 24px 16px 90px; /* harus lebih besar dari 60px margin negatif filter */
   }
@@ -1494,6 +1588,7 @@ h3,
   }
 }
 
+/* [SS-04] [SS-11] */
 @media (max-width: 600px) {
   .features-section {
     flex-direction: column;
@@ -1506,6 +1601,7 @@ h3,
   }
 }
 
+/* [SS-09] (class lama) + [SS-12] */
 @media (max-width: 480px) {
   .profile-section .member-grid {
     grid-template-columns: repeat(2, 1fr);
