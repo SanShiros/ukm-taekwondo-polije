@@ -1,0 +1,1620 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;700;900&display=swap");
+
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║  PETA KODE SS (cocok dengan komentar di index.html)          ║
+   ║                                                              ║
+   ║  [SS-02] Hero / Beranda          → bagian 2                  ║
+   ║  [SS-03] Tentang SEOGI           → bagian 11                 ║
+   ║  [SS-04] Fitur (3 kartu)         → bagian 3                  ║
+   ║  [SS-05] Jadwal latihan          → bagian 4                  ║
+   ║  [SS-06] Lokasi latihan          → bagian 5                  ║
+   ║  [SS-07] Cara bergabung          → bagian 6                  ║
+   ║  [SS-08] Profil: sejarah         → bagian 7 (sub atas)       ║
+   ║  [SS-09] Profil: struktur org.   → bagian 7 (sub bawah)      ║
+   ║  [SS-10] Prestasi: header        → bagian 8 (sub 1)          ║
+   ║  [SS-11] Prestasi: filter+kartu  → bagian 8 (sub 2)          ║
+   ║  [SS-12] Galeri foto             → bagian 8 (sub 3)          ║
+   ║  [SS-13] Lightbox + tombol atas  → bagian 9                  ║
+   ║  [SS-14] Footer (ikon sosial)    → bagian 12                 ║
+   ║  Global: bagian 1 (dasar), 10 (animasi)                      ║
+   ║  Responsif semua bagian: bagian 13 (tiap blok diberi tag SS) ║
+   ╚══════════════════════════════════════════════════════════════╝ */
+
+/* =========================================================
+   1. DASAR  [GLOBAL]
+   ========================================================= */
+body {
+  margin: 0;
+  background-color: #fff;
+  font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.btn-primary,
+.btn-outline {
+  font-family: "Roboto", sans-serif;
+}
+
+.btn-primary {
+  background: #8f1618;
+  color: #fff;
+  border: 1px solid #8f1618;
+}
+.btn-primary:hover {
+  background: #701414;
+}
+
+.btn-outline {
+  background: #fff;
+  color: #8f1618;
+  border: 1px solid #8f1618;
+}
+.btn-outline:hover {
+  background: #8f1618;
+  color: #fff;
+}
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-02] HERO / BERANDA                                  ║
+   ║  Ubah di sini: foto utama, kartu judul, tombol           ║
+   ║  Lihat Preview & Kontak                                  ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   2. HERO
+   ========================================================= */
+.hero-wrap {
+  position: relative;
+  min-height: 100vh;
+  background-color: #fff;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: center top;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 100px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.hero-image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+}
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-info-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1000px;
+  margin-top: -70px;
+  padding: 16px 24px 18px;
+  background: #fff;
+  border: 1px solid #e3a8a8;
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  margin: 0 0 6px;
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #8f1618;
+}
+.hero-text p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #4b4b4b;
+}
+
+.hero-buttons {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  display: flex;
+  gap: 12px;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  padding: 8px 32px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Tombol Preview */
+.hero-buttons .btn-outline {
+  background: #fff;
+  color: #8f1618;
+  border: 1px solid #8f1618;
+}
+
+.hero-buttons .btn-outline:hover {
+  background: #8f1618;
+  color: #fff;
+}
+
+/* Tombol Kontak */
+.hero-buttons .btn-primary {
+  background: #8f1618;
+  color: #fff;
+  border: 1px solid #8f1618;
+}
+
+.hero-buttons .btn-primary:hover {
+  background: #701414;
+  color: #fff;
+}
+/* ══════════════════ /SS-02 HERO ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-04] FITUR / 3 KARTU MERAH                           ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   3. FITUR (3 kartu)
+   ========================================================= */
+
+.features-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.feature-card {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px 24px;
+  background-color: #8f1618;
+  color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* kilau saat hover */
+.feature-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -80%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+.feature-card:hover::after {
+  left: 130%;
+}
+
+.feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+.feature-card:hover .feature-icon {
+  transform: scale(1.15) rotate(-6deg);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.feature-card p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #e2e2e2;
+}
+/* ══════════════════ /SS-04 FITUR ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-05] JADWAL LATIHAN                                  ║
+   ║  Ubah di sini: kartu putih, tabel jadwal, tombol WA      ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   4. JADWAL LATIHAN
+   ========================================================= */
+.schedule-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.schedule-container {
+  width: 100%;
+  max-width: 1160px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.11);
+}
+
+.schedule-info {
+  flex: 1;
+  max-width: 350px;
+}
+
+.schedule-badge {
+  display: block;
+  margin-bottom: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #8f1618;
+}
+
+.schedule-title {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  line-height: 1.3;
+  color: #333;
+}
+
+.schedule-desc {
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.schedule-table-wrapper {
+  flex: 1.5;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+.schedule-table thead {
+  background: #8f1618;
+  color: #fff;
+}
+.schedule-table th {
+  padding: 15px 20px;
+  border: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+}
+.schedule-table td {
+  padding: 18px 20px;
+  color: #333;
+  border-bottom: 1px solid #eaeaea;
+}
+.schedule-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.schedule-table tbody td:first-child {
+  font-weight: 600;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #8f1618;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+.btn-whatsapp:hover {
+  background: #a00000;
+  transform: translateY(-2px);
+}
+/* ══════════════════ /SS-05 JADWAL LATIHAN ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-06] LOKASI LATIHAN                                  ║
+   ║  Ubah di sini: kartu lokasi, tombol Maps, ukuran peta    ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   5. LOKASI
+   ========================================================= */
+.location-card {
+  max-width: 1160px;
+  margin: 24px auto 0;
+  padding: 28px 32px 32px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.location-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.location-badge {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #8b1a1a;
+}
+
+.location-name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+.location-button {
+  flex: 0 0 auto;
+  padding: 11px 24px;
+  background: #fff;
+  border: 2px solid #8b1a1a;
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #8b1a1a;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+.location-button:hover {
+  background: #8b1a1a;
+  color: #fff;
+}
+
+.location-map {
+  border-radius: 16px;
+  overflow: hidden;
+}
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: 340px;
+  border: 0;
+}
+/* ══════════════════ /SS-06 LOKASI ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-07] CARA BERGABUNG                                  ║
+   ║  Ubah di sini: 3 langkah, garis putus-putus, 2 tombol    ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   6. CARA BERGABUNG
+   ========================================================= */
+.join-section {
+  max-width: 1160px;
+  margin: 40px auto 0;
+  padding: 40px 40px 44px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  scroll-margin-top: 110px;
+  box-sizing: border-box;
+}
+
+.join-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.join-badge {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #8b1a1a;
+}
+
+.join-title {
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+
+.join-desc {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #5c5c5c;
+}
+
+.join-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.join-steps::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  left: 16.66%;
+  right: 16.66%;
+  border-top: 2px dashed #d9a8a8;
+  z-index: 0;
+}
+
+.join-step {
+  position: relative;
+  z-index: 1;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.join-step-number {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #8b1a1a;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  box-shadow: 0 0 0 6px #fff;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+.join-step:hover .join-step-number {
+  transform: translateY(-4px);
+  background: #6f1313;
+}
+
+.join-step-icon {
+  margin-bottom: 8px;
+  color: #8b1a1a;
+}
+
+.join-step h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #2a2a2a;
+}
+.join-step p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #5c5c5c;
+}
+
+.join-step-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #8b1a1a;
+  text-decoration: underline;
+}
+.join-step-link:hover {
+  color: #6f1313;
+}
+
+.join-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.join-button {
+  padding: 13px 30px;
+  border: 2px solid #8b1a1a;
+  border-radius: 999px;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+.join-button-solid {
+  background: #8b1a1a;
+  color: #fff;
+}
+.join-button-solid:hover {
+  background: #6f1313;
+  border-color: #6f1313;
+}
+.join-button-outline {
+  background: #fff;
+  color: #8b1a1a;
+}
+.join-button-outline:hover {
+  background: #8b1a1a;
+  color: #fff;
+}
+/* ══════════════════ /SS-07 CARA BERGABUNG ══════════════════ */
+
+/* =========================================================
+   7. PROFILE  (dibagi 2: SS-08 sejarah, SS-09 struktur)
+   ========================================================= */
+.profile-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+  color: #1a1a1a;
+}
+
+.profile-section .section-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #8f1618;
+}
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-08] PROFIL: SEJARAH SINGKAT                         ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* --- Sejarah singkat --- */
+.profile-section .history {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  margin-top: 32px;
+}
+.profile-section .org-logo {
+  flex: 0 0 38%;
+}
+.profile-section .org-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.profile-section .history-text {
+  flex: 1;
+}
+.profile-section .history-text h3 {
+  margin: 0 0 14px;
+  font-size: 32px;
+  font-weight: bolder;
+  color: #8f1618;
+}
+.profile-section .history-text p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  text-align: justify;
+}
+.profile-section .history-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.profile-section .history-actions a {
+  display: inline-block;
+  padding: 10px 28px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+/* ══════════════════ /SS-08 SEJARAH ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-09] PROFIL: STRUKTUR ORGANISASI                     ║
+   ║  Ubah di sini: kotak merah, kartu Koordinator,           ║
+   ║  kontras warna & gaya judul "Struktur Organisasi"        ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* --- Struktur anggota --- */
+.profile-section .member-structure {
+  margin-top: 28px;
+  padding: 48px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #8f1618 0%, #6e1012 100%);
+}
+
+.profile-section .eyebrow {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.profile-section .co-card {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  margin-top: 28px;
+}
+
+.profile-section .co-photo {
+  flex: 0 0 240px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #8f1618;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+.profile-section .co-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.profile-section .co-text {
+  max-width: 520px;
+}
+
+.profile-section .co-role {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.profile-section .co-text h4 {
+  margin: 18px 0 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.profile-section .co-divider {
+  width: 48px;
+  height: 2px;
+  margin: 24px 0;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.profile-section .co-quote {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* [SS-09] responsif khusus kartu Koordinator */
+@media (max-width: 720px) {
+  .profile-section .member-structure {
+    padding: 28px;
+  }
+  .profile-section .co-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+  }
+  .profile-section .co-photo {
+    flex-basis: auto;
+    width: 220px;
+  }
+}
+/* ══════════════════ /SS-09 STRUKTUR ORGANISASI ══════════════════ */
+
+/* =========================================================
+   8. PRESTASI DAN GALERI  (dibagi 3: SS-10, SS-11, SS-12)
+   ========================================================= */
+.achievements-section {
+  width: 100%;
+  background: #fff;
+}
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-10] PRESTASI: HEADER & ANGKA STATISTIK              ║
+   ║  Ubah di sini: banner merah, judul, 20+ Medali / 100+    ║
+   ╚══════════════════════════════════════════════════════════╝ */
+.achievements-section .achievements-header {
+  padding: 38px 44px 100px;
+  background: #8f1618;
+  color: #fff;
+  text-align: center;
+}
+.achievements-section .achievements-header h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.achievements-section .achievements-header p {
+  max-width: 560px;
+  margin: 6px auto 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.achievements-section .stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 900px;
+  margin: 32px auto 0;
+}
+.achievements-section .stats h3 {
+  flex: 1;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+/* ══════════════════ /SS-10 PRESTASI HEADER ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-11] PRESTASI: FILTER & KARTU PIAGAM                 ║
+   ║  Ubah di sini: tombol filter, kartu prestasi, medali,    ║
+   ║  tampilan data kosong (.prestasi-empty)                  ║
+   ╚══════════════════════════════════════════════════════════╝ */
+.achievements-section .prestasi {
+  position: relative;
+  max-width: 1300px;
+  margin: -60px auto 0;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.prestasi-filter {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.chip {
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #8f1618;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.chip:hover {
+  background: #f6e3e3;
+}
+.chip.active {
+  background: #8f1618;
+  color: #fff;
+}
+
+.prestasi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.prestasi-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e9b9ba;
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+.prestasi-card:hover {
+  transform: translateY(-6px);
+  border-color: #8f1618;
+  box-shadow: 0 12px 28px rgba(143, 22, 24, 0.18);
+}
+
+.prestasi-photo {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f6e3e3;
+}
+.prestasi-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.prestasi-card:hover .prestasi-photo img {
+  transform: scale(1.06);
+}
+.prestasi-photo .medal {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.prestasi-body {
+  padding: 16px 20px 20px;
+}
+.prestasi-card h4 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  color: #1a1a1a;
+}
+.prestasi-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.prestasi-card .meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+.prestasi-card .tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fbeaea;
+  color: #8f1618;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.medal {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.medal-emas {
+  background: #fff1c2;
+  color: #8a6400;
+}
+.medal-perak {
+  background: #e8e8ec;
+  color: #4a4a55;
+}
+.medal-perunggu {
+  background: #f5dcc8;
+  color: #7a4318;
+}
+
+.btn-more {
+  margin-top: 28px;
+  padding: 10px 32px;
+  border: 1px solid #8f1618;
+  border-radius: 999px;
+  background: #fff;
+  color: #8f1618;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-more:hover {
+  background: #8f1618;
+  color: #fff;
+}
+
+.prestasi-empty {
+  grid-column: 1 / -1; /* biar melebar penuh walau grid-nya 3 kolom */
+  padding: 48px 24px;
+  text-align: center;
+  border: 1px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  color: #fff; /* ganti ke warna gelap kalau background section-nya terang */
+}
+.prestasi-empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+.prestasi-empty-desc {
+  margin-top: 6px;
+  font-size: 14px;
+  opacity: 0.75;
+  color: #1a1a1a;
+}
+/* ══════════════════ /SS-11 PRESTASI FILTER & KARTU ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-12] GALERI FOTO                                     ║
+   ║  Ubah di sini: judul galeri, grid foto, ikon "i",        ║
+   ║  (tambah label foto & pemisah piagam di sini)            ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* --- Galeri --- */
+.achievements-section .gallery {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 48px 24px 48px;
+}
+
+/* judul galeri (sekarang terlihat) */
+.achievements-section .gallery .gallery-title {
+  margin: 0 0 6px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: #8f1618;
+}
+.achievements-section .gallery .gallery-hint {
+  margin: 0 0 28px;
+  font-size: 14px;
+  text-align: center;
+  color: #5c5c5c;
+}
+
+.achievements-section .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* item galeri (button pembungkus gambar) */
+.gallery-item {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+.gallery-item:focus-visible {
+  outline: 3px solid #8f1618;
+  outline-offset: 3px;
+}
+.achievements-section .gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+.gallery-item:hover img {
+  transform: scale(1.03);
+}
+
+/* ikon kecil sebagai petunjuk bisa diklik */
+.gallery-item::after {
+  content: "i";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(143, 22, 24, 0.9);
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: italic;
+  pointer-events: none;
+}
+/* ══════════════════ /SS-12 GALERI FOTO ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-13] LIGHTBOX (POPUP FOTO) & TOMBOL KE ATAS          ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   9. LIGHTBOX DAN TOMBOL KE ATAS
+   ========================================================= */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.lightbox.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-figure {
+  margin: 0;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 65vh;
+  border-radius: 8px;
+}
+.lightbox-figure figcaption {
+  width: 100%;
+  margin-top: 16px;
+  padding: 16px 20px;
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 4px solid #8f1618;
+}
+.lightbox-figure figcaption h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #8f1618;
+}
+.lightbox-figure figcaption p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close:hover {
+  background: #fff;
+  color: #8f1618;
+}
+
+.to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: #8f1618;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+.to-top.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.to-top:hover {
+  background: #701414;
+}
+/* ══════════════════ /SS-13 LIGHTBOX & TO-TOP ══════════════════ */
+
+/* =========================================================
+   10. ANIMASI  [GLOBAL: muncul saat scroll + fade hero]
+   ========================================================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-image {
+  animation: fadeUp 0.8s ease both;
+}
+.hero-info-card {
+  animation: fadeUp 0.8s ease 0.25s both;
+}
+
+/* muncul saat di-scroll (class .in ditambahkan lewat JavaScript) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+.js .reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .hero-image,
+  .hero-info-card {
+    animation: none;
+  }
+}
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-03] TENTANG SEOGI                                   ║
+   ║  Ubah di sini: judul besar, garis merah, 3 poin pil      ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   11. INTRO (TENTANG SEOGI)
+   ========================================================= */
+.intro-section {
+  padding: 80px 24px 40px;
+}
+
+.intro-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.intro-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--primary, #c8102e);
+  margin-bottom: 16px;
+}
+
+.intro-title {
+  font-family: "Newsreader", serif;
+  font-weight: 500;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.intro-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--primary, #c8102e);
+}
+
+.intro-body {
+  padding-left: 32px;
+  border-left: 3px solid var(--primary, #c8102e);
+}
+
+.intro-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 16px;
+  color: #444;
+}
+
+.intro-points {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.intro-points li {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  font-size: 14px;
+  background: #fff;
+}
+/* ══════════════════ /SS-03 TENTANG SEOGI ══════════════════ */
+
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  [SS-14] FOOTER: IKON MEDIA SOSIAL                       ║
+   ║  (gaya footer lainnya ada di footer.css)                 ║
+   ║  Ikon baru otomatis ikut gaya ini                        ║
+   ╚══════════════════════════════════════════════════════════╝ */
+/* =========================================================
+   12. FOOTER SOSIAL
+   ========================================================= */
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-social a:hover {
+  background: #fff;
+  color: #8f1618;
+  transform: translateY(-3px);
+}
+/* ══════════════════ /SS-14 FOOTER SOSIAL ══════════════════ */
+
+/* =========================================================
+   13. RESPONSIF (dari layar besar ke kecil, taruh paling bawah)
+   Tiap blok diberi tag SS supaya gampang dicari
+   ========================================================= */
+
+/* --- Tablet dan HP: hero setinggi isinya, bukan 100vh --- */
+/* [SS-02] */
+@media (max-width: 1024px) {
+  .hero-wrap {
+    min-height: auto;
+  }
+  .hero-section {
+    min-height: auto;
+    justify-content: flex-start;
+  }
+}
+
+/* --- Tablet saja --- */
+/* [SS-02] */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-section {
+    padding: 120px 24px 50px;
+  }
+  .hero-image,
+  .hero-info-card {
+    max-width: 850px;
+  }
+  .hero-info-card {
+    margin-top: -50px;
+    padding: 20px;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+  .hero-buttons {
+    position: static;
+    margin-top: 16px;
+  }
+}
+
+/* [SS-09] grid anggota (class lama, kemungkinan tidak terpakai lagi) + [SS-11] [SS-12] [SS-10] */
+@media (max-width: 992px) {
+  .profile-section .member-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .prestasi-grid,
+  .achievements-section .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .achievements-section .stats h3 {
+    font-size: 24px;
+  }
+}
+
+/* [SS-04] */
+@media (max-width: 900px) {
+  .features-section {
+    gap: 15px;
+    padding: 30px 15px;
+  }
+  .feature-card {
+    padding: 24px 18px;
+  }
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+  .feature-card p {
+    font-size: 0.85rem;
+  }
+}
+
+/* HP (di bawah 768px): isinya per bagian, lihat tag SS di tiap komentar */
+@media (max-width: 768px) {
+  /* [SS-03] intro */
+  .intro-section {
+    padding: 56px 20px 24px;
+  }
+  .intro-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .intro-body {
+    padding-left: 20px;
+  }
+
+  /* [SS-02] hero */
+  .hero-section {
+    padding-top: 110px;
+    padding-bottom: 48px;
+  }
+  .hero-info-card {
+    margin-top: -40px;
+    padding: 16px;
+  }
+  .hero-buttons {
+    position: static;
+    margin-top: 14px;
+    gap: 8px;
+  }
+  .hero-buttons button {
+    flex: 1;
+    padding: 10px 16px;
+  }
+
+  /* [SS-05] jadwal */
+  .schedule-container {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+  .schedule-info {
+    max-width: 100%;
+  }
+  .schedule-table-wrapper {
+    overflow-x: auto;
+  }
+  .schedule-table {
+    min-width: 500px;
+  }
+
+  /* [SS-06] lokasi */
+  .location-card {
+    margin: 20px 16px 0;
+    padding: 22px 18px 20px;
+    border-radius: 20px;
+  }
+  .location-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .location-name {
+    font-size: 19px;
+  }
+  .location-button {
+    text-align: center;
+  }
+  .location-map iframe {
+    height: 260px;
+  }
+
+  /* [SS-07] cara bergabung */
+  .join-section {
+    margin: 24px 16px 0;
+    padding: 28px 20px 32px;
+    border-radius: 20px;
+  }
+  .join-header {
+    text-align: left;
+    margin-bottom: 28px;
+  }
+  .join-title {
+    font-size: 26px;
+  }
+  .join-steps {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .join-steps::before {
+    display: none;
+  }
+  .join-step {
+    display: flex;
+    gap: 16px;
+    padding: 0 0 26px;
+    text-align: left;
+  }
+  .join-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 46px;
+    bottom: 4px;
+    left: 20px;
+    border-left: 2px dashed #d9a8a8;
+  }
+  .join-step-number {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin: 0;
+    font-size: 18px;
+    box-shadow: 0 0 0 4px #fff;
+  }
+  .join-step-icon {
+    display: none;
+  }
+  .join-step h3 {
+    margin-top: 8px;
+    font-size: 17px;
+  }
+  .join-actions {
+    flex-direction: column;
+    margin-top: 12px;
+  }
+  .join-button {
+    text-align: center;
+  }
+
+  /* [SS-08] [SS-09] profile */
+  .profile-section {
+    padding: 24px 16px 40px;
+  }
+  .profile-section .section-title {
+    font-size: 20px;
+  }
+  .profile-section .history {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .profile-section .org-logo {
+    flex: none;
+    width: 200px;
+  }
+  .profile-section .history-text h3 {
+    font-size: 24px;
+  }
+  .profile-section .history-text p {
+    font-size: 14px;
+  }
+  .profile-section .history-actions {
+    justify-content: center;
+  }
+  .profile-section .member-structure .section-title {
+    font-size: 24px;
+  }
+
+  /* [SS-10] [SS-12] prestasi dan galeri */
+  .achievements-section .achievements-header {
+    padding: 24px 16px 90px; /* harus lebih besar dari 60px margin negatif filter */
+  }
+  .achievements-section .achievements-header h2 {
+    font-size: 24px;
+  }
+  .achievements-section .achievements-header p {
+    font-size: 12px;
+  }
+  .achievements-section .stats {
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .achievements-section .stats h3 {
+    font-size: 18px;
+    text-align: center;
+  }
+  .achievements-section .gallery {
+    padding: 32px 16px 40px;
+  }
+  .achievements-section .gallery .gallery-title {
+    font-size: 24px;
+  }
+}
+
+/* [SS-04] [SS-11] */
+@media (max-width: 600px) {
+  .features-section {
+    flex-direction: column;
+  }
+  .feature-card {
+    width: 100%;
+  }
+  .prestasi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* [SS-09] (class lama) + [SS-12] */
+@media (max-width: 480px) {
+  .profile-section .member-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .profile-section .member-info h4 {
+    font-size: 12px;
+  }
+  .profile-section .member-info p {
+    font-size: 10px;
+  }
+  .achievements-section .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

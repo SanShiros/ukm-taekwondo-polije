@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;700;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff;
+  font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1,
+h2,
+h3,
+.btn-primary {
+  font-family: "Roboto", sans-serif;
+}
+
+.hero-section {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 1100px;
+  padding: 60px 40px;
+  border-radius: 8px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.text-content {
+  flex: 1;
+  max-width: 550px;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  color: #8f1618;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.main-title .highlight {
+  color: #8f1618;
+}
+
+/* ---------- Visi ---------- */
+.section-label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: "Roboto", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #8f1618;
+}
+
+.visi-box {
+  margin-bottom: 26px;
+  padding: 18px 22px;
+  background: #fbeaea;
+  border-left: 4px solid #8f1618;
+  border-radius: 12px;
+  scroll-margin-top: 20px;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+}
+
+.visi-box .description {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---------- Misi ---------- */
+.misi-block {
+  margin-bottom: 30px;
+  scroll-margin-top: 20px;
+}
+
+.misi-list {
+  list-style: none;
+  counter-reset: misi;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.misi-list li {
+  counter-increment: misi;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.misi-list li::before {
+  content: counter(misi);
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #8f1618;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ---------- Tombol ---------- */
+.btn-primary {
+  display: inline-block;
+  background-color: #8f1618;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 35px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #701414;
+  transform: translateY(-2px);
+}
+
+/* ---------- Gambar ---------- */
+.image-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  aspect-ratio: 4 / 5;
+  background-color: #8f1618;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* ---------- Animasi ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: slideUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.image-content.reveal {
+  animation-delay: 0.3s;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- HP ---------- */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 30px 16px;
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .text-content {
+    max-width: 100%;
+    order: 2;
+  }
+
+  .image-content {
+    order: 1;
+    width: 100%;
+  }
+
+  .main-title {
+    font-size: 2rem;
+  }
+
+  .image-wrapper {
+    height: 400px;
+    aspect-ratio: auto;
+  }
+}
