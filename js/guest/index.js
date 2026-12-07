@@ -25,7 +25,7 @@ const prestasi = [
   { judul: "Piagam", event: "Kejuaraan Taekwondo Jawa Timur", tahun: 2025, level: "Regional", medali: "Emas", foto: "../assets/images/Podium3.jpeg" },
 ];
 
-const PER_PAGE = 3;
+const PER_PAGE = 4;
 let filter = "Semua";
 let shown = PER_PAGE;
 
@@ -74,6 +74,7 @@ function renderPrestasi() {
   if (list.length === 0) {
     grid.innerHTML = `
       <div class="prestasi-empty">
+      
         <p class="prestasi-empty-title">Belum ada data yang sesuai</p>
         <p class="prestasi-empty-desc">Prestasi kategori ${filter} akan segera ditambahkan.</p>
       </div>`;
