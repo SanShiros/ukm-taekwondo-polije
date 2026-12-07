@@ -45,7 +45,8 @@ h3,
 .navbar-logo {
   display: flex;
   align-items: center;
-  gap: 8px;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .navbar-logo .logo-icon,
